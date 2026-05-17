@@ -1,0 +1,8 @@
+{
+  "name": "Tra Federline Portfolio",
+  "description": "A clean, modern, and responsive single-page portfolio featuring projects, blog, and contact sections.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
